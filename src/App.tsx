@@ -15,6 +15,7 @@ import CounterAdvanced from "@/components/CounterAdvanced.tsx";
 import NameChanger from "@/components/NameChanger.tsx";
 import StateWithArray from "@/components/StateWithArray.tsx";
 import CounterAdvancedWithCustomHook from "@/components/CounterAdvancedWithCustomHook.tsx";
+import NameChangerWithEffect from "@/components/NameChangerWithEffect.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -58,7 +59,8 @@ function App() {
                     {/*<CounterAdvanced/>*/}
                     {/*<NameChanger/>*/}
                     {/*<StateWithArray/>*/}
-                    <CounterAdvancedWithCustomHook/>
+                    {/*<CounterAdvancedWithCustomHook/>*/}
+                    <NameChangerWithEffect/>
                 </Card>
 
 
