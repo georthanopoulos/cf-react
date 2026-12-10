@@ -27,6 +27,14 @@ const StateWithArray = () => {
         setItems((prev) => prev.filter((e) => e.id !== item_id));
     }
 
+    const toggleItem = (id: string) => {
+        setItems((prev) =>
+            prev.map((item) =>
+                item.id === id ? {...item, done: !item.done} : item
+            )
+        );
+    }
+
     return (
         <>
             <div className="flex gap-2">
@@ -47,7 +55,10 @@ const StateWithArray = () => {
             <ul className="pt-4 space-y-2">
                 {items.map((item) => (
                     <li key={item.id} className="flex items-center justify-between gap-2">
-                        <button className="line-through text-cf-gray">
+                        <button
+                            className={ item.done ? "line-through text-green-800" : ""}
+                            onClick={() => toggleItem(item.id)}
+                        >
                             {item.text}
                         </button>
                         <button className=" bg-cf-dark-red  text-white py-1 px-3"
