@@ -25,6 +25,7 @@ import FocusInput from "@/components/FocusInput.tsx";
 import CounterWithRef from "@/components/CounterWithRef.tsx";
 import StopWatch from "@/components/StopWatch.tsx";
 import ChatBot from "@/components/ChatBot.tsx";
+import LoginForm from "@/components/LoginForm.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -82,7 +83,8 @@ function App() {
                 {/*<FocusInput/>*/}
                 {/*<CounterWithRef/>*/}
                 {/*<StopWatch/>*/}
-                <ChatBot/>
+                {/*<ChatBot/>*/}
+                <LoginForm/>
 
 
 
