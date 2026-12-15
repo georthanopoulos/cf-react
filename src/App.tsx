@@ -32,6 +32,7 @@ import HomePage from "@/pages/HomePage.tsx";
 import UserPage from "@/pages/UserPage.tsx";
 import NotFoundPage from "@/pages/NotFoundPage.tsx";
 import RouterLayout from "@/components/RouterLayout.tsx";
+import SearchPage from "@/pages/SearchPage.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -127,7 +128,10 @@ function App() {
 
                     {/*<Route path="files/*" element={<File/>}/>*/}
                     {/*const params = useParms()*/}
-                    {/*const filePath = params["*];*/}
+                    {/*const filePath = params["*"];*/}
+
+                    {/*http://localhost:5173/search?query=coding+factory&page=10*/}
+                    <Route path="search" element={<SearchPage/>} />
 
                 </Route>
                 <Route path="*" element={<NotFoundPage/>} />
