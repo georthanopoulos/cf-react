@@ -4,8 +4,8 @@ const HomePage = () => {
 
     const links = [
         {path: '/', label: "Home Page"},
-        {path: '/timer', label: "Timer Example"},
-        {path: '/name-changer', label: "NameChanger Example"},
+        {path: '/examples/timer', label: "Timer Example"},
+        {path: '/examples/name-changer', label: "NameChanger Example"},
     ]
 
 

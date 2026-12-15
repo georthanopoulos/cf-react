@@ -93,9 +93,22 @@ function App() {
             {/*</Layout>*/}
 
             <Routes>
+                {/*http://localhost:5173/*/}
                 <Route path="/" element={<HomePage/>} />
-                <Route path="timer" element={<Timer/>} />
-                <Route path="name-changer" element={<NameChanger/>} />
+                {/*http://localhost:5173/timer*/}
+                {/*<Route path="timer" element={<Timer/>} />*/}
+                {/*http://localhost:5173/name-changer*/}
+                {/*<Route path="name-changer" element={<NameChanger/>} />*/}
+
+                <Route path="examples">
+                    {/* http://localhost:5173/examples/ */}
+                    <Route path="/" element={<Timer/>} />
+                    {/* http://localhost:5173/examples/timer */}
+                    <Route path="timer" element={<Timer/>} />
+                    {/* http://localhost:5173/examples/name-changer */}
+                    <Route path="name-changer" element={<NameChanger/>} />
+                </Route>
+
             </Routes>
 
         </>
