@@ -29,6 +29,7 @@ import LoginForm from "@/components/LoginForm.tsx";
 import PreviousValue from "@/components/PreviousValue.tsx";
 import {Route, Routes} from "react-router";
 import HomePage from "@/pages/HomePage.tsx";
+import UserPage from "@/pages/UserPage.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -102,12 +103,20 @@ function App() {
 
                 <Route path="examples">
                     {/* http://localhost:5173/examples/ */}
-                    <Route path="/" element={<Timer/>} />
+                    <Route path="" element={<Timer/>} />
                     {/* http://localhost:5173/examples/timer */}
                     <Route path="timer" element={<Timer/>} />
                     {/* http://localhost:5173/examples/name-changer */}
                     <Route path="name-changer" element={<NameChanger/>} />
                 </Route>
+
+                {/* http://localhost:5173/users/15 */}
+                {/*<Route path="users/:userId" element={<UserPage/>} />*/}
+                <Route path="users">
+                    <Route path=":userId" element={<UserPage/>} />
+                </Route>
+
+
 
             </Routes>
 
