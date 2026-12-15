@@ -30,6 +30,8 @@ import PreviousValue from "@/components/PreviousValue.tsx";
 import {Route, Routes} from "react-router";
 import HomePage from "@/pages/HomePage.tsx";
 import UserPage from "@/pages/UserPage.tsx";
+import NotFoundPage from "@/pages/NotFoundPage.tsx";
+import RouterLayout from "@/components/RouterLayout.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -94,30 +96,41 @@ function App() {
             {/*</Layout>*/}
 
             <Routes>
-                {/*http://localhost:5173/*/}
-                <Route path="/" element={<HomePage/>} />
-                {/*http://localhost:5173/timer*/}
-                {/*<Route path="timer" element={<Timer/>} />*/}
-                {/*http://localhost:5173/name-changer*/}
-                {/*<Route path="name-changer" element={<NameChanger/>} />*/}
 
-                <Route path="examples">
-                    {/* http://localhost:5173/examples/ */}
-                    <Route path="" element={<Timer/>} />
-                    {/* http://localhost:5173/examples/timer */}
-                    <Route path="timer" element={<Timer/>} />
-                    {/* http://localhost:5173/examples/name-changer */}
-                    <Route path="name-changer" element={<NameChanger/>} />
+                <Route element={<RouterLayout/>}>
+
+
+                    {/*http://localhost:5173/*/}
+                    <Route path="/" element={<HomePage/>} />
+                    {/*http://localhost:5173/timer*/}
+                    {/*<Route path="timer" element={<Timer/>} />*/}
+                    {/*http://localhost:5173/name-changer*/}
+                    {/*<Route path="name-changer" element={<NameChanger/>} />*/}
+
+                    <Route path="examples">
+                        {/* http://localhost:5173/examples/ */}
+                        {/*<Route path="" element={<Timer/>} />*/}
+                        {/* http://localhost:5173/examples/timer */}
+                        {/*<Route path="timer" element={<Timer/>} />*/}
+                        {/* http://localhost:5173/examples/timer
+          http://localhost:5173/examples */}
+                        <Route path="timer?" element={<Timer/>} />
+                        {/* http://localhost:5173/examples/name-changer */}
+                        <Route path="name-changer" element={<NameChanger/>} />
+                    </Route>
+
+                    {/* http://localhost:5173/users/15 */}
+                    {/*<Route path="users/:userId" element={<UserPage/>} />*/}
+                    <Route path="users">
+                        <Route path=":userId" element={<UserPage/>} />
+                    </Route>
+
+                    {/*<Route path="files/*" element={<File/>}/>*/}
+                    {/*const params = useParms()*/}
+                    {/*const filePath = params["*];*/}
+
                 </Route>
-
-                {/* http://localhost:5173/users/15 */}
-                {/*<Route path="users/:userId" element={<UserPage/>} />*/}
-                <Route path="users">
-                    <Route path=":userId" element={<UserPage/>} />
-                </Route>
-
-
-
+                <Route path="*" element={<NotFoundPage/>} />
             </Routes>
 
         </>
