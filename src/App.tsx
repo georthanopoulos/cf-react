@@ -35,6 +35,7 @@ import RouterLayout from "@/components/RouterLayout.tsx";
 import SearchPage from "@/pages/SearchPage.tsx";
 import ControlledInput from "../ControlledInput.tsx";
 import UncontrolledInput from "@/components/UncontrolledInput.tsx";
+import MultifieldForm from "@/components/MultifieldForm.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -124,6 +125,9 @@ function App() {
                         <Route path="controlled-input" element={<ControlledInput/>} />
                         {/* http://localhost:5173/examples/uncontrolled-input */}
                         <Route path="uncontrolled-input" element={<UncontrolledInput/>} />
+
+                        {/*http://localhost:5173/examples/multifield-form*/}
+                        <Route path="multifield-form" element={<MultifieldForm/>} />
                     </Route>
 
                     {/* http://localhost:5173/users/15 */}
