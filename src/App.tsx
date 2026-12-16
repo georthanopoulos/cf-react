@@ -36,6 +36,7 @@ import SearchPage from "@/pages/SearchPage.tsx";
 import ControlledInput from "../ControlledInput.tsx";
 import UncontrolledInput from "@/components/UncontrolledInput.tsx";
 import MultifieldForm from "@/components/MultifieldForm.tsx";
+import MultifieldFormWithValidation from "@/components/MultifieldFormWithValidation.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -128,6 +129,7 @@ function App() {
 
                         {/*http://localhost:5173/examples/multifield-form*/}
                         <Route path="multifield-form" element={<MultifieldForm/>} />
+                        <Route path="multifield-form-validation" element={<MultifieldFormWithValidation/>} />
                     </Route>
 
                     {/* http://localhost:5173/users/15 */}
