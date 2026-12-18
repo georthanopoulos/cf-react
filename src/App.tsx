@@ -33,7 +33,7 @@ import UserPage from "@/pages/UserPage.tsx";
 import NotFoundPage from "@/pages/NotFoundPage.tsx";
 import RouterLayout from "@/components/RouterLayout.tsx";
 import SearchPage from "@/pages/SearchPage.tsx";
-import ControlledInput from "../ControlledInput.tsx";
+import ControlledInput from "./components/ControlledInput.tsx";
 import UncontrolledInput from "@/components/UncontrolledInput.tsx";
 import MultifieldForm from "@/components/MultifieldForm.tsx";
 import MultifieldFormWithValidation from "@/components/MultifieldFormWithValidation.tsx";
