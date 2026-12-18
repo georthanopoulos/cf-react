@@ -38,6 +38,7 @@ import UncontrolledInput from "@/components/UncontrolledInput.tsx";
 import MultifieldForm from "@/components/MultifieldForm.tsx";
 import MultifieldFormWithValidation from "@/components/MultifieldFormWithValidation.tsx";
 import MultifieldFormWithZod from "@/components/MultifieldFormWithZod.tsx";
+import MultifieldFormWithReactHook from "@/components/MultifieldFormWithReactHook.tsx";
 // import Layout from "@/components/Layout.tsx";
 
 function App() {
@@ -132,6 +133,7 @@ function App() {
                         <Route path="multifield-form" element={<MultifieldForm/>} />
                         <Route path="multifield-form-validation" element={<MultifieldFormWithValidation/>} />
                         <Route path="multifield-form-zod" element={<MultifieldFormWithZod/>} />
+                        <Route path="multifield-form-rhf" element={<MultifieldFormWithReactHook/>} />
                     </Route>
 
                     {/* http://localhost:5173/users/15 */}
